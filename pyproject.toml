@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signal-processing-toolkit"
+version = "0.1.0"
+description = "A Python toolkit for digital signal processing and ADC spectral analysis: FFT, windowing, SNR/SFDR/ENOB/THD metrics, and publication-quality spectrum plots."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Zohreh Sedighrad" }]
+keywords = ["DSP", "FFT", "ADC", "SNR", "SFDR", "ENOB", "spectral-analysis", "windowing"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "ruff>=0.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/Zohrehsr/signal-processing-toolkit"
+Repository = "https://github.com/Zohrehsr/signal-processing-toolkit"
+Issues = "https://github.com/Zohrehsr/signal-processing-toolkit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"
