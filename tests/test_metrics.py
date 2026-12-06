@@ -2,6 +2,7 @@
 
 import numpy as np
 import pytest
+
 from sigproc.metrics import (
     ADCMetrics,
     adc_metrics,

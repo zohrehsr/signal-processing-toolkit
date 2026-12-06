@@ -2,6 +2,7 @@
 
 import numpy as np
 import pytest
+
 from sigproc.spectral import PowerSpectrum, compute_psd, compute_spectrum, find_peaks
 
 

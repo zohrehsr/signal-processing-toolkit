@@ -2,6 +2,7 @@
 
 import numpy as np
 import pytest
+
 from sigproc.windows import WindowFunction, compare_windows, get_window, list_windows
 
 
